@@ -6,7 +6,7 @@
 
 *静态分析 · 隔离多视角审查 · 动态蜜罐沙箱 —— 支持 Claude Code、Codex、openclaw、Hermes。*
 
-[![version](https://img.shields.io/badge/version-1.0.0-1f6feb)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-1.0.1-1f6feb)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-3fb950)](#-许可证)
 [![python](https://img.shields.io/badge/python-纯标准库-1f6feb)](#)
 [![runtimes](https://img.shields.io/badge/运行时-Claude%20·%20Codex%20·%20openclaw%20·%20Hermes-8957e5)](#-跨运行时支持)
@@ -172,7 +172,7 @@ python scripts/package_dist.py --no-fixtures --out dist
 
 ## 📋 更新日志 · 许可证 · 致谢
 
-- **v1.0.0** —— 见 [CHANGELOG.md](CHANGELOG.md)。
+- **v1.0.1** —— 见 [CHANGELOG.md](CHANGELOG.md)。
 - **许可证：** MIT（见 [LICENSE](LICENSE)）—— 仅覆盖 skill-review 自身原创代码。
 - **致谢：** 使用 [Anthropic 的 `skill-creator`](https://github.com/anthropics/skills/tree/main/skills/skill-creator)（Apache-2.0）创作，并遵循 [Claude Agent Skills](https://github.com/anthropics/skills) 格式。skill-review 为**独立项目，与 Anthropic 无隶属关系、未获其背书**。详见 [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md)。
 

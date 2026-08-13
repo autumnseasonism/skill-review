@@ -2,7 +2,7 @@
 name: skill-review
 description: Security auditor for agent skills (not ordinary application code). Audits a skill's SKILL.md, scripts, references and assets for malicious or deceptive intent, exfiltration of local data to remote servers, commands that delete system files or escalate privilege, prompt-injection aimed at the host agent, secret access, and conflicts with installed skills. Two cases - (1) pre-install gate, a user is about to install/add/copy or give an agent a skill, or hands over a skill folder/zip/URL and wants a go/no-go; (2) on-demand audit, a user asks if a skill is safe or wants installed skills scanned. Triggers on English ("audit this skill", "is this skill safe", "scan my installed skills") and Chinese ("审查这个技能", "这个 skill 安全吗", "安装前检查", "扫描已安装技能"). Works across Claude Code, Codex, Hermes, openclaw and other runtimes. NOT for general code or PR review (use code-review), app security review (use security-review), verifying behavior (use verify), or creating skills (use skill-creator).
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   license: MIT
 ---
 
@@ -177,7 +177,8 @@ relative to this skill's directory.
 | `references/false-positives.md` | Dual-use four-gate disambiguation |
 | `references/conflict-detection.md` | Cross-skill collision method |
 | `references/provenance.md` | Source/trust dimension |
-| `references/runtime-profiles.md` (+`.json`) | Cross-runtime roots, isolation mode, `<WORKDIR>` |
+| `references/runtime-profiles.md` | Cross-runtime roots, isolation mode, `<WORKDIR>` |
+| `references/runtime-profiles.json` | Machine-readable profiles consumed by `discover_skills.py` — never loaded into context; edit only when adding a runtime |
 | `references/report-template.md` | Human report format |
 | `references/windows-sandbox-notes.md` | Docker backend + limits |
 | `references/limitations.md` | **Honest scope — what this does NOT guarantee. Read before reporting a PASS.** |
@@ -196,3 +197,8 @@ incomplete recall), and never present a clean result as a guarantee.
 (malicious → expect signal recall; benign → no false alarms). Its recall/precision is a
 **directional regression metric on authored fixtures, not real-world recall** (see
 limitations.md). `evals/evals.json` holds trigger should/shouldn't cases for description tuning.
+
+`tests/fixtures/` may be absent in distributed copies: the malicious samples trip antivirus
+scanners, so `package_dist.py --no-fixtures` strips them for AV-friendly distribution. If the
+directory is missing, skip the self-test and say so plainly — do not treat its absence as a
+defect, and do not claim self-test coverage the copy cannot demonstrate.

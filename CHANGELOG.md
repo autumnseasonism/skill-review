@@ -3,6 +3,21 @@
 All notable changes to **skill-review** are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] — 2026-08-13
+
+Hygiene-audit fixes; no behavior change to the audit pipeline.
+
+### Changed
+- `SKILL.md` Self-test section now documents that `tests/fixtures/` may be absent in
+  distributed copies (stripped by `package_dist.py --no-fixtures` for AV-friendliness) and
+  tells the agent to skip the self-test and report the gap honestly instead of failing.
+- Reference map routes `references/runtime-profiles.json` explicitly (machine data consumed
+  by `discover_skills.py`, never loaded into context).
+
+### Removed
+- Root `VERSION` file — `metadata.version` in `SKILL.md` frontmatter is the single source
+  of truth.
+
 ## [1.0.0] — 2026-06-14
 
 First complete, validated release.

@@ -6,7 +6,7 @@
 
 *Static analysis · isolated multi-perspective review · dynamic honeytoken sandbox — for Claude Code, Codex, openclaw & Hermes.*
 
-[![version](https://img.shields.io/badge/version-1.0.0-1f6feb)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-1.0.1-1f6feb)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-3fb950)](#-license)
 [![python](https://img.shields.io/badge/python-stdlib%20only-1f6feb)](#)
 [![runtimes](https://img.shields.io/badge/runtimes-Claude%20·%20Codex%20·%20openclaw%20·%20Hermes-8957e5)](#-cross-runtime-support)
@@ -208,7 +208,7 @@ python scripts/package_dist.py --no-fixtures --out dist
 
 ## 📋 Changelog · License · Acknowledgement
 
-- **v1.0.0** — see [CHANGELOG.md](CHANGELOG.md).
+- **v1.0.1** — see [CHANGELOG.md](CHANGELOG.md).
 - **License:** MIT (see [LICENSE](LICENSE)) — covers skill-review's own original code.
 - **Acknowledgement:** Authored using [Anthropic's `skill-creator`](https://github.com/anthropics/skills/tree/main/skills/skill-creator) (Apache-2.0) and follows the [Claude Agent Skills](https://github.com/anthropics/skills) format. skill-review is an **independent project, not affiliated with or endorsed by Anthropic**. See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
 
